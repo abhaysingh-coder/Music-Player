@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+     <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Music Player</title>
+          <!-- Favicon -->
+          <link rel="shortcut icon" href="Images/music.png" type="image/x-icon">
+
+          <!-- Fontawsome -->
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <!-- Bootstrap CSS -->
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+          <!-- External CSS -->
+          <link rel="stylesheet" href="CSS/style.css">
+
+     </head>
+     <body class="bg-dark">
+
+          <!-- Body Starts -->
+          <div id="outer" class="mx-auto mt-5 border rounded-5 bg-light">
+               <div class="mx-auto my-5 rounded-circle" id="img"></div>
+               <div class="row my-3">
+                    <div class="col-sm-7 mx-auto">
+                         <marquee direction="right" id="title" class="fs-3 fw-bolder"></marquee>
+                    </div>
+               </div>
+               <!-- <div class="row">
+                    <div class="col-sm-4 mx-auto">
+                         <div class="row">
+                              <div class="col-sm-4">
+                                   
+                              </div>
+                              <div class="col-sm-4">
+                                   <button class="btn rounded-circle" onclick="">
+                                        <i class="fa-solid fa-volume-xmark fa-xl"></i>
+                                   </button>
+                              </div>
+                              <div class="col-sm-4">
+                                   <button class="btn rounded-circle" onclick="">
+                                        <i class="fa-solid fa-volume-high fa-xl"></i>
+                                   </button>
+                              </div>
+                         </div>
+                    </div>
+               </div> -->
+               <div class="row my-3">
+                    <!-- <div class="col-sm-4 text-end">
+                         <button class="btn rounded-circle" onclick="">
+                              <i class="fa-solid fa-volume-high fa-xl"></i>
+                         </button>
+                    </div> -->
+                    <div class="col-sm-4 mx-auto">
+                         <div class="row">
+                              <div class="col-sm-4">
+                                   <button class="btn rounded-circle" onclick="pre()">
+                                        <i class="fa-solid fa-backward fa-xl"></i>
+                                   </button>
+                              </div>
+                              <div class="col-sm-4">
+                                   <button class="btn rounded-circle" onclick="clic()">
+                                        <i class="fa-solid fa-play fa-xl" id="button"></i>
+                                   </button>
+                              </div>
+                              <div class="col-sm-4">
+                                   <button class="btn rounded-circle" onclick="net()">
+                                        <i class="fa-solid fa-forward fa-xl"></i>
+                                   </button>
+                              </div>
+                         </div>                       
+                    </div>
+               </div>
+          </div>
+          <!-- Body Ends  -->
+          <audio src="" id="audio"></audio>
+
+          <!-- Bootstrap JS -->
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+          <!-- External JS -->
+           <script src="JS/Script.js"></script>
+     </body>
+</html>
